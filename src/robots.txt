@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /studio
+Disallow: /api/
+Sitemap: https://studentpulse-campus.parth-sharma-8403.chatgpt.site/sitemap.xml

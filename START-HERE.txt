@@ -1,0 +1,34 @@
+﻿StudentPulse AI | Campus Interview Practice और Campus Store
+Sites संस्करण 4 • सोर्स कमिट 3c7c023b0a64a8f67630398ce7d0586025582ebc
+
+लैपटॉप पर कैसे चलाएँ
+
+1. ZIP को Extract All से निकालें। Node.js 24 LTS इंस्टॉल रखें।
+2. StudentPulse-AI फ़ोल्डर को VS Code में खोलें। इसी फ़ोल्डर में Terminal खोलें।
+3. ये कमांड एक-एक करके चलाएँ।
+
+   npm run build
+   npm test
+   npm run dev
+
+4. ब्राउज़र में http://localhost:5173 खोलें। सर्वर रोकने के लिए Ctrl+C दबाएँ।
+
+   Campus Store      http://localhost:5173/store
+   Interview Lab     http://localhost:5173/interview
+   Skills Check      http://localhost:5173/practice
+   Faculty Toolkit   http://localhost:5173/faculty
+
+इस प्रोजेक्ट को चलाने के लिए npm install की ज़रूरत नहीं है। लोकल सर्वर अलग, अस्थायी डेटाबेस बनाता है। सर्वर बंद करने पर लोकल डेटा मिट जाता है। विश्वसनीय कंप्यूटर और नेटवर्क पर ही इसका इस्तेमाल करें। होस्ट की पहचान के बिना /studio और मालिक की सुविधाएँ बंद रहती हैं।
+
+फ़ाइलें कहाँ हैं
+
+• src में पेज, स्टाइल, प्रश्न, फ़ीडबैक और Worker API हैं। स्टोर के लिए store.html, store-body.inc और store.js देखें।
+• media में फ़ॉन्ट, वीडियो, वर्कशीट और ऑफलाइन अभ्यास हैं। केवल इंटरव्यू अभ्यास के लिए media/kit-StudentPulse-Interview-Lab.html को सीधे खोल सकते हैं।
+• drizzle में डेटाबेस बनाने के SQL migration हैं। README.md में होस्टिंग और पेमेंट की जानकारी है।
+• generate.py और pack.py दोबारा चलाने पर जनरेट किए गए पेज बदलेंगे। बदलाव करने से पहले इनकी मूल टेम्पलेट फ़ाइलें देखें।
+
+इस निजी सोर्स कॉपी में मालिक की कार्यशाला और कॉलेज संपर्क शोध सामग्री भी है। media/kit-* या पूरे प्रोजेक्ट को सीधे सार्वजनिक फ़ाइल सर्वर पर न डालें। लाइव ग्राहकों की पूछताछ, ट्रांज़ैक्शन, पासवर्ड और सेवा की कुंजियाँ शामिल नहीं हैं। लाइव साइट के लिए भरोसेमंद साइन-इन, D1 और सर्वर की सुरक्षित सेटिंग्स अलग से चाहिए।
+
+प्रकाशित साइट
+https://studentpulse-campus.parth-sharma-8403.chatgpt.site
+https://studentpulse-campus.parth-sharma-8403.chatgpt.site/store

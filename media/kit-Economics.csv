@@ -1,0 +1,6 @@
+Scenario,Paid single pilots,Paid four-cohort programmes,Total cohorts,Max seats,Price per pilot INR,Price per programme INR,Illustrative gross INR,Gap to INR 1000000 before refunds,Assumption
+Single pilots,40,0,40,4000,25000,100000,1000000,0,Separate paid cohorts only
+Programme mix,8,8,40,4000,25000,100000,1000000,0,No pilot already included in a programme
+Programmes,0,10,40,4000,25000,100000,1000000,0,Payment collected upfront
+First validation,1,0,1,100,25000,100000,25000,975000,No renewal assumed
+Twelve prospective campuses buying a pilot each,12,0,12,1200,25000,100000,300000,700000,Upper scenario for list at one pilot per campus and zero evidence of actual purchases
